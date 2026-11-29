@@ -1,6 +1,28 @@
 [
  {
   "destaque": false,
+  "encontrado": "2026-11-29",
+  "fontes": [
+   "Opportunities Corners"
+  ],
+  "id": "13058e730f3f41e6",
+  "motivos": [
+   "ia: ai",
+   "etapa: phd",
+   "financiamento: fellowship",
+   "elegibilidade: open to all"
+  ],
+  "pontos": 9,
+  "prazo": "2027-01-27",
+  "prazo_rotulo": "",
+  "publicado": "2026-11-29",
+  "resumo": "Applications are now open for the fully funded Law AI Summer Fellowship 2027, held in Cambridge, UK, and welcoming applicants from around the world. The fellowship has a duration of 10 weeks and includes a mandatory in-person week in Cambridge, UK, from 5 to 9 July 2027. The Institute for Law & AI will cover all the […] The post Law AI Summer Fellowship 2027 in UK (Fully Funded) appeared first on Opportunities Corner",
+  "tipo": "bolsa",
+  "titulo": "Law AI Summer Fellowship 2027 in UK (Fully Funded)",
+  "url": "https://opportunitiescorners.com/law-ai-summer-fellowship-2027-in-uk/"
+ },
+ {
+  "destaque": false,
   "encontrado": "2026-11-27",
   "fontes": [
    "fundsforNGOs"
