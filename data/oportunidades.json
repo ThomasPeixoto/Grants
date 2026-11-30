@@ -1,5 +1,108 @@
 [
  {
+  "destaque": true,
+  "encontrado": "2026-11-30",
+  "fontes": [
+   "Terra Viva Grants"
+  ],
+  "id": "7c23d7dbcb1e2be4",
+  "motivos": [
+   "fonte +1",
+   "ecologia: biodivers, conservation, wildlife",
+   "financiamento: small grants",
+   "elegibilidade: developing countr"
+  ],
+  "pontos": 14,
+  "prazo": "",
+  "prazo_rotulo": "",
+  "publicado": "2026-11-30",
+  "resumo": "The Jana Robeyst Trust Fund provides financial resources to small non-profit organizations and individuals to carry out conservation research in Sub-Saharan Africa. Priority will be given to projects related to the conservation of forest elephants. Applicants can be based anywhere in the world. Funding is €1,500 per applicant. Application deadlines for small conservation grants are ... Read more The post Jana Robeyst",
+  "tipo": "pesquisa",
+  "titulo": "Jana Robeyst Trust Fund — Small Grants for Conservation in Africa",
+  "url": "https://www.terravivagrants.org/small-grants-for-conservation-in-africa/"
+ },
+ {
+  "destaque": false,
+  "encontrado": "2026-11-30",
+  "fontes": [
+   "fundsforNGOs"
+  ],
+  "id": "e01e5d0a51f7a098",
+  "motivos": [
+   "ecologia: conservation, wildlife, climate change"
+  ],
+  "pontos": 9,
+  "prazo": "",
+  "prazo_rotulo": "",
+  "publicado": "2026-11-30",
+  "resumo": "The Awesome Foundation's Conservation and Climate chapter offers micro-grants to support creative and impactful projects focused on wildlife conservation, habitat protection, climate change, ecotourism, or environmental communication. Individuals or small teams with innovative ideas that might be overlooked by larger funding organizations are encouraged to apply. The next application deadline is 25 September 2026. Th",
+  "tipo": "outro",
+  "titulo": "Request for Applications: Conservation and Climate Chapter Microgrants",
+  "url": "https://www2.fundsforngos.org/fellowships/request-for-applications-conservation-and-climate-chapter-microgrants/"
+ },
+ {
+  "destaque": false,
+  "encontrado": "2026-11-30",
+  "fontes": [
+   "fundsforNGOs"
+  ],
+  "id": "175b82e0b508b9cb",
+  "motivos": [
+   "ecologia: conservation, marine, coastal"
+  ],
+  "pontos": 9,
+  "prazo": "",
+  "prazo_rotulo": "",
+  "publicado": "2026-11-30",
+  "resumo": "The David and Lucile Packard Foundation: A Long-Term Commitment to Chile’s Coastal Health The David and Lucile Packard Foundation, based in Los Altos, California, has a significant and sustained interest in supporting marine conservation efforts globally, with Chile being a key focus. Since 2008, the foundation has directed substantial financial resources towards safeguarding Chile’s rich... [Read More] The post 5 Fo",
+  "tipo": "pesquisa",
+  "titulo": "5 Foundations Behind Coastal Conservation Grants in Chile and the Projects They Backed",
+  "url": "https://www2.fundsforngos.org/articles-searching-grants-and-donors/5-foundations-behind-coastal-conservation-grants-in-chile-and-the-projects-they-backed/"
+ },
+ {
+  "destaque": false,
+  "encontrado": "2026-11-30",
+  "fontes": [
+   "Terra Viva Grants"
+  ],
+  "id": "d38bb3cb0978d077",
+  "motivos": [
+   "fonte +1",
+   "ecologia: biodivers, conservation, wildlife",
+   "elegibilidade: developing countr",
+   "só para ONGs ou organizações (-4)"
+  ],
+  "pontos": 8,
+  "prazo": "",
+  "prazo_rotulo": "",
+  "publicado": "2026-11-30",
+  "resumo": "The Critical Ecosystem Partnership Fund (CEPF) invites local and international civil society organizations to submit letters of inquiry for large grants supporting biodiversity conservation in the Mountains of Central Asia Biodiversity Hotspot. Projects must be located in the hotspot area of Afghanistan, Kazakhstan, Kyrgyzstan, Tajikistan, Turkmenistan or Uzbekistan and focus on priority Key Biodiversity Areas ... Re",
+  "tipo": "outro",
+  "titulo": "Critical Ecosystem Partnership Fund — Biodiversity Conservation in the Mountains of Central Asia",
+  "url": "https://www.terravivagrants.org/small-grants-biodiversity-conservation-mountains-central-asia/"
+ },
+ {
+  "destaque": false,
+  "encontrado": "2026-11-30",
+  "fontes": [
+   "Terra Viva Grants"
+  ],
+  "id": "a467718f587582c0",
+  "motivos": [
+   "fonte +1",
+   "ecologia: ecosystem",
+   "financiamento: fellowship"
+  ],
+  "pontos": 6,
+  "prazo": "2026-12-22",
+  "prazo_rotulo": "",
+  "publicado": "2026-11-30",
+  "resumo": "The Green RISE East Africa Fellowship is for founders and leaders of for-profit green ventures in Kenya, Uganda, Tanzania, Rwanda, Ethiopia, Burundi, South Sudan or Somalia, and for senior ecosystem enablers at such businesses. It targets climate-focused enterprises that reduce poverty and create dignified green jobs for young rural women and youth. The fellowship is ... Read more The post Acumen Academy — East Afric",
+  "tipo": "bolsa",
+  "titulo": "Acumen Academy — East Africa Fellowship for Climate-Focused Enterprises",
+  "url": "https://www.terravivagrants.org/east-africa-fellowship-for-climate-focused-enterprises/"
+ },
+ {
   "destaque": false,
   "encontrado": "2026-11-29",
   "fontes": [
