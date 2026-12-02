@@ -1,5 +1,26 @@
 [
  {
+  "destaque": false,
+  "encontrado": "2026-12-02",
+  "fontes": [
+   "fundsforNGOs"
+  ],
+  "id": "5ee1e968ac3f3947",
+  "motivos": [
+   "ia: artificial intelligence",
+   "etapa: phd",
+   "financiamento: fellowship"
+  ],
+  "pontos": 7,
+  "prazo": "2026-12-12",
+  "prazo_rotulo": "",
+  "publicado": "2026-12-01",
+  "resumo": "The STEP Project is a collaborative initiative by Radboud University Medical Center, KCMC University, and other partners, aiming to integrate 3D technology and artificial intelligence (AI) into prosthetic care in Tanzania. This PhD fellowship focuses on understanding and evaluating the implementation of these technologies in the Tanzanian healthcare system. The deadline for applications is 12 December 2026. The post ",
+  "tipo": "bolsa",
+  "titulo": "PhD Fellowship in 3D Technology and Artificial Intelligence in Prosthetic Care – STEP Project (Tanzania)",
+  "url": "https://www2.fundsforngos.org/fellowships/phd-fellowship-in-3d-technology-and-artificial-intelligence-in-prosthetic-care-step-project-tanzania/"
+ },
+ {
   "destaque": true,
   "encontrado": "2026-11-30",
   "fontes": [
