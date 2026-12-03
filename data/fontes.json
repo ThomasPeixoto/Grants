@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-02",
+ "atualizado": "2026-12-03",
  "fontes": {
   "Conservation Leadership Programme": {
    "itens": 10,
@@ -26,8 +26,8 @@
    "status": "ok"
   },
   "Opportunities for Africans": {
-   "erro": "HTTP sem resposta",
-   "status": "erro"
+   "itens": 10,
+   "status": "ok"
   },
   "Opportunity Desk (fellowships)": {
    "itens": 10,

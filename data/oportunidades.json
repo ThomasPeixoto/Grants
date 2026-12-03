@@ -1,5 +1,46 @@
 [
  {
+  "destaque": true,
+  "encontrado": "2026-12-03",
+  "fontes": [
+   "Scholars4Dev"
+  ],
+  "id": "240728947caf37f9",
+  "motivos": [
+   "ia: machine learning, artificial intelligence",
+   "etapa: phd",
+   "financiamento: fellowships, scholarship",
+   "elegibilidade: international students"
+  ],
+  "pontos": 14,
+  "prazo": "2027-01-18",
+  "prazo_rotulo": "",
+  "publicado": "2026-12-02",
+  "resumo": "2027-28 Bocconi PhD Fellowships are open to candidates of any citizenship. The 59 fellowships pay €27,000 a year and waive tuition fees for a PhD at Bocconi University in Milan, Italy. Deadline: 18 January 2027 (8 February 2027 for two programmes). Read more » The post Bocconi University PhD Fellowships for International Students first appeared on Scholars4DeV . Bocconi University PhD Degree Deadline: 18 Jan 2027 (an",
+  "tipo": "bolsa",
+  "titulo": "Bocconi University PhD Fellowships for International Students",
+  "url": "https://www.scholars4dev.com/bocconi-university-phd-fellowships/"
+ },
+ {
+  "destaque": false,
+  "encontrado": "2026-12-03",
+  "fontes": [
+   "fundsforNGOs"
+  ],
+  "id": "b6e45081210dacb1",
+  "motivos": [
+   "ecologia: ecolog, conservation"
+  ],
+  "pontos": 6,
+  "prazo": "",
+  "prazo_rotulo": "",
+  "publicado": "2026-12-03",
+  "resumo": "The Aranyani Earth Grant offers financial support and mentorship to individuals working at the intersection of ecology, community, and culture in Northeast India and West Bengal. This initiative aims to foster ecological conservation and cultural preservation in these underfunded regions. Applications are open from November 2026 to 31 March 2027. The post Call for Applications: The Aranyani Earth Grant (India) first ",
+  "tipo": "outro",
+  "titulo": "Call for Applications: The Aranyani Earth Grant (India)",
+  "url": "https://www2.fundsforngos.org/fellowships/call-for-applications-the-aranyani-earth-grant-india/"
+ },
+ {
   "destaque": false,
   "encontrado": "2026-12-02",
   "fontes": [
