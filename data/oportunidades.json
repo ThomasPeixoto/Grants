@@ -1,5 +1,45 @@
 [
  {
+  "destaque": false,
+  "encontrado": "2026-12-04",
+  "fontes": [
+   "fundsforNGOs"
+  ],
+  "id": "0cd2c3f62b0e2180",
+  "motivos": [
+   "ecologia: biodivers",
+   "financiamento: small grants"
+  ],
+  "pontos": 5,
+  "prazo": "",
+  "prazo_rotulo": "",
+  "publicado": "2026-12-04",
+  "resumo": "The IKI Small Grants program, part of the International Climate Initiative (IKI) by the German Federal Government, invites local organizations in ODA-eligible countries to apply for funding to support climate and biodiversity projects. This 8th call for proposals emphasizes Nature-based Solutions (NbS) and will accept applications from 15 November 2026 to 8 January 2027. The post Call for Proposals: 8th IKI Small Gra",
+  "tipo": "pesquisa",
+  "titulo": "Call for Proposals: 8th IKI Small Grants for Nature-based Solutions",
+  "url": "https://www2.fundsforngos.org/fellowships/call-for-proposals-8th-iki-small-grants-for-nature-based-solutions/"
+ },
+ {
+  "destaque": false,
+  "encontrado": "2026-12-04",
+  "fontes": [
+   "fundsforNGOs"
+  ],
+  "id": "12ac4ea7adbef459",
+  "motivos": [
+   "ecologia: ecosystem",
+   "financiamento: small grants"
+  ],
+  "pontos": 5,
+  "prazo": "2026-12-10",
+  "prazo_rotulo": "",
+  "publicado": "2026-12-04",
+  "resumo": "The United Nations Development Programme (UNDP) is inviting proposals for the implementation of an Ecosystem-Based Adaptation, Sustainable Land Stewardship, and Resilient Rural Livelihoods Project in Panta District, Bong County, Liberia. This opportunity is part of the Global Environment Facility Small Grants Programme (GEF-SGP) and aims to support community-based environmental projects. The deadline for submission i",
+  "tipo": "pesquisa",
+  "titulo": "Call for Proposals: Ecosystem-Based Adaptation and Resilient Rural Livelihoods Project (Liberia)",
+  "url": "https://www2.fundsforngos.org/fellowships/call-for-proposals-ecosystem-based-adaptation-and-resilient-rural-livelihoods-project-liberia/"
+ },
+ {
   "destaque": true,
   "encontrado": "2026-12-03",
   "fontes": [
