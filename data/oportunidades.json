@@ -1,6 +1,66 @@
 [
  {
   "destaque": false,
+  "encontrado": "2026-12-07",
+  "fontes": [
+   "fundsforNGOs"
+  ],
+  "id": "d303e1257ae0f700",
+  "motivos": [
+   "ecologia: ocean",
+   "elegibilidade: latin america"
+  ],
+  "pontos": 5,
+  "prazo": "",
+  "prazo_rotulo": "",
+  "publicado": "2026-12-07",
+  "resumo": "The IDFA Bertha Fund (IBF) is a dedicated initiative supporting independent, author-driven documentary filmmaking in regions with limited access to funding and distribution. Offered by the International Documentary Film Festival Amsterdam (IDFA) in collaboration with the Bertha Foundation, the fund targets filmmakers across Africa, Asia, Eastern Europe, Latin America, the Caribbean, and Oceania. Key deadlines for 202",
+  "tipo": "outro",
+  "titulo": "Apply Now for Minority Co-Production Grants",
+  "url": "https://www2.fundsforngos.org/fellowships/apply-now-for-minority-co-production-grants/"
+ },
+ {
+  "destaque": false,
+  "encontrado": "2026-12-07",
+  "fontes": [
+   "Opportunity Desk (fellowships)"
+  ],
+  "id": "577dcf06505ff5c2",
+  "motivos": [
+   "ia: ai",
+   "financiamento: fellowship"
+  ],
+  "pontos": 5,
+  "prazo": "2027-01-31",
+  "prazo_rotulo": "",
+  "publicado": "2026-12-07",
+  "resumo": "Deadline: January 31, 2027 Applications are open for the Cambridge Digital Minds Fellowship 2027. Cambridge Digital Minds is a research group at the University of Cambridge, led by Lucius Caviola. They work on open questions about digital minds, such as whether AI systems could have consciousness, welfare or moral status, and how society should respond. [...]",
+  "tipo": "bolsa",
+  "titulo": "Cambridge Digital Minds Fellowship 2027 (Funded)",
+  "url": "https://opportunitydesk.org/2026/12/07/cambridge-digital-minds-fellowship-2027/"
+ },
+ {
+  "destaque": false,
+  "encontrado": "2026-12-07",
+  "fontes": [
+   "Opportunity Desk (fellowships)"
+  ],
+  "id": "befe143e7a9cc284",
+  "motivos": [
+   "ia: ai",
+   "financiamento: fellowship"
+  ],
+  "pontos": 5,
+  "prazo": "2027-01-06",
+  "prazo_rotulo": "",
+  "publicado": "2026-12-07",
+  "resumo": "Deadline: January 6, 2027 Applications for the OpenAI Foundation Fellowship 2027 are now open. The OpenAI Foundation Fellowship is a selective, two-year paid Fellowship connecting engineers with leading nonprofits using AI to serve communities around the world. You’ll join a nonprofit’s technical team as their full-time employee, applying your software engineering and applied AI skills [...]",
+  "tipo": "bolsa",
+  "titulo": "OpenAI Foundation Fellowship 2027",
+  "url": "https://opportunitydesk.org/2026/12/07/openai-foundation-fellowship-2027/"
+ },
+ {
+  "destaque": false,
   "encontrado": "2026-12-04",
   "fontes": [
    "fundsforNGOs"
