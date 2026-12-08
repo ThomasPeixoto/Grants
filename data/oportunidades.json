@@ -1,6 +1,25 @@
 [
  {
   "destaque": false,
+  "encontrado": "2026-12-08",
+  "fontes": [
+   "fundsforNGOs"
+  ],
+  "id": "4a621bfba2975100",
+  "motivos": [
+   "ia: machine learning, ai"
+  ],
+  "pontos": 6,
+  "prazo": "2026-12-15",
+  "prazo_rotulo": "",
+  "publicado": "2026-12-08",
+  "resumo": "The Odisha Energy Innovation Challenge & Hackathon 2027, organized by PanIIT Alumni India in partnership with the Energy Department, Government of Odisha, invites participants to develop AI and machine learning solutions for Odisha's power sector challenges. The event is part of the PanIIT Odisha Summit 2027 and offers a platform for innovation and collaboration. The application deadline is 15 December 2026. The post",
+  "tipo": "outro",
+  "titulo": "Odisha Energy Innovation Challenge & Hackathon (India)",
+  "url": "https://www2.fundsforngos.org/fellowships/odisha-energy-innovation-challenge-hackathon-india/"
+ },
+ {
+  "destaque": false,
   "encontrado": "2026-12-07",
   "fontes": [
    "fundsforNGOs"
