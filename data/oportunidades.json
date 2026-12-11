@@ -1,5 +1,70 @@
 [
  {
+  "destaque": true,
+  "encontrado": "2026-12-11",
+  "fontes": [
+   "Terra Viva Grants"
+  ],
+  "id": "b9c25910713b6248",
+  "motivos": [
+   "fonte +1",
+   "ecologia: biodivers, conservation, wildlife",
+   "etapa: doctoral",
+   "financiamento: fellowship, scholarships",
+   "elegibilidade: global south",
+   "pós-doc (-3)"
+  ],
+  "pontos": 15,
+  "prazo": "",
+  "prazo_rotulo": "",
+  "publicado": "2026-12-10",
+  "resumo": "The Penn-TNC Sustainability and Conservation Science Postdoctoral Fellowship is run by the University of Pennsylvania’s Vagelos Institute for Energy Science and Technology with The Nature Conservancy (TNC). The 2027 projects cover wildlife-compatible wind energy siting, climate risk and adaptation pathways in the Global South, and a digital twin for flood decisions in Philadelphia. Researchers from ... Read more The ",
+  "tipo": "bolsa",
+  "titulo": "University of Pennsylvania and The Nature Conservancy — Postdoctoral Fellowship in Sustainability and Conservation Science 2027",
+  "url": "https://www.terravivagrants.org/conservation-science-postdoctoral-fellowship/"
+ },
+ {
+  "destaque": false,
+  "encontrado": "2026-12-11",
+  "fontes": [
+   "Terra Viva Grants"
+  ],
+  "id": "a28c19c8be133ea5",
+  "motivos": [
+   "fonte +1",
+   "ecologia: conservation",
+   "elegibilidade: latin america"
+  ],
+  "pontos": 6,
+  "prazo": "2026-12-31",
+  "prazo_rotulo": "",
+  "publicado": "2026-12-10",
+  "resumo": "Celebrate Urban Birds offers mini-grants for creative environmental education on bird conservation and shared natural habitat, focusing on community-led projects. Only organisations in the United States, Latin America, the Caribbean and Canada can apply, and individuals are not eligible. Grants range from US$250 to US$2,500 and include free training, downloadable materials and ongoing support from ... Read more The p",
+  "tipo": "outro",
+  "titulo": "Celebrate Urban Birds — Mini-Grants for Community Bird Conservation",
+  "url": "https://www.terravivagrants.org/mini-grants-for-community-bird-conservation/"
+ },
+ {
+  "destaque": false,
+  "encontrado": "2026-12-11",
+  "fontes": [
+   "Opportunity Desk (fellowships)"
+  ],
+  "id": "876299b4f35789ca",
+  "motivos": [
+   "ia: ai",
+   "financiamento: fellowship"
+  ],
+  "pontos": 5,
+  "prazo": "2027-01-07",
+  "prazo_rotulo": "",
+  "publicado": "2026-12-10",
+  "resumo": "Deadline: January 7, 2027 Applications are open for the IAPS Congressional AI Fellowship 2027. The IAPS Congressional AI Fellowship brings together House and Senate staff interested in frontier AI policy for two days of educational briefings, discussion, and a tabletop exercise on key challenges and opportunities as AI capabilities advance. The program requires no prior [...]",
+  "tipo": "bolsa",
+  "titulo": "Institute for AI Policy and Strategy (IAPS) Congressional AI Fellowship 2027",
+  "url": "https://opportunitydesk.org/2026/12/10/iaps-congressional-ai-fellowship-2027/"
+ },
+ {
   "destaque": false,
   "encontrado": "2026-12-08",
   "fontes": [
