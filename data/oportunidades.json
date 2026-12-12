@@ -1,5 +1,26 @@
 [
  {
+  "destaque": false,
+  "encontrado": "2026-12-12",
+  "fontes": [
+   "fundsforNGOs"
+  ],
+  "id": "703cbd33e82742a8",
+  "motivos": [
+   "ia: ai",
+   "financiamento: fellowship",
+   "elegibilidade: worldwide"
+  ],
+  "pontos": 7,
+  "prazo": "2027-01-06",
+  "prazo_rotulo": "",
+  "publicado": "2026-12-11",
+  "resumo": "The OpenAI Foundation Fellowship offers a unique, two-year paid opportunity for software engineers with applied AI skills to work with leading nonprofits worldwide. As a Fellow, you'll be a full-time employee of a nonprofit, leveraging your technical skills to advance the organization's mission and impact. The application period opens on 3 December 2026 and closes on 6 January 2027, giving interested candidates ample",
+  "tipo": "bolsa",
+  "titulo": "Applications Open for OpenAI Nonprofit AI Engineering Fellowship",
+  "url": "https://www2.fundsforngos.org/fellowships/applications-open-for-openai-nonprofit-ai-engineering-fellowship/"
+ },
+ {
   "destaque": true,
   "encontrado": "2026-12-11",
   "fontes": [
