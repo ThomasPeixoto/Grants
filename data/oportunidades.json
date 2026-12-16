@@ -1,5 +1,47 @@
 [
  {
+  "destaque": true,
+  "encontrado": "2026-12-16",
+  "fontes": [
+   "fundsforNGOs"
+  ],
+  "id": "bbbf22bef7c9e924",
+  "motivos": [
+   "ia: machine learning, artificial intelligence",
+   "etapa: doctoral, early-career",
+   "financiamento: fellowship",
+   "elegibilidade: worldwide",
+   "pós-doc (-3)"
+  ],
+  "pontos": 11,
+  "prazo": "2026-12-31",
+  "prazo_rotulo": "",
+  "publicado": "2026-12-16",
+  "resumo": "The Wallenberg-NTU Presidential Postdoctoral Fellowship offers a unique opportunity for early-career researchers worldwide to conduct independent research at Nanyang Technological University (NTU) in Singapore and a Wallenberg Autonomous Systems and Software Program (WASP) partner institution in Sweden. Supported by the Knut and Alice Wallenberg Foundation, this fellowship aims to foster innovation in fields such as ",
+  "tipo": "bolsa",
+  "titulo": "CFAs: Wallenberg-NTU Presidential Postdoctoral Fellowship",
+  "url": "https://www2.fundsforngos.org/cat/cfas-wallenberg-ntu-presidential-postdoctoral-fellowship/"
+ },
+ {
+  "destaque": false,
+  "encontrado": "2026-12-16",
+  "fontes": [
+   "fundsforNGOs"
+  ],
+  "id": "041d17664e6394d3",
+  "motivos": [
+   "ecologia: conservation, marine, coastal"
+  ],
+  "pontos": 9,
+  "prazo": "2027-01-22",
+  "prazo_rotulo": "",
+  "publicado": "2026-12-16",
+  "resumo": "The Regional Partnership for the Conservation of the Coastal and Marine Zone in West Africa (PRCM) and its partners have announced the 2nd Call for Proposals under the WACA ResIP 2 project. This funding initiative supports action research projects aimed at enhancing the resilience of the West African coastline. The deadline for application submissions is 22 January 2027. The post Call for Proposals: WACA ResIP 2 Fund",
+  "tipo": "outro",
+  "titulo": "Call for Proposals: WACA ResIP 2 Funding for Research Institutions",
+  "url": "https://www2.fundsforngos.org/fellowships/call-for-proposals-waca-resip-2-funding-for-research-institutions/"
+ },
+ {
   "destaque": false,
   "encontrado": "2026-12-16",
   "fontes": [
@@ -19,6 +61,26 @@
   "tipo": "bolsa",
   "titulo": "M3 Fellowship 2027 in London, UK (Fully Funded)",
   "url": "https://opportunitiescorners.com/m3-fellowship-2027/"
+ },
+ {
+  "destaque": false,
+  "encontrado": "2026-12-16",
+  "fontes": [
+   "Opportunity Desk (fellowships)"
+  ],
+  "id": "48c7e1c8909d624c",
+  "motivos": [
+   "ia: ai",
+   "etapa: early-career"
+  ],
+  "pontos": 5,
+  "prazo": "2027-02-28",
+  "prazo_rotulo": "",
+  "publicado": "2026-12-16",
+  "resumo": "Deadline: February 28, 2027 Applications are open for the Claude Corps 2027. Claude Corps — a partnership between CodePath and Anthropic — places early-career fellows inside nonprofits, government agencies, and public-interest organizations for a year to put AI to work on problems that matter. Fellows embed full-time at a host organization — building real solutions [...]",
+  "tipo": "outro",
+  "titulo": "Apply for the Claude Corps 2027 ($85,000 salary)",
+  "url": "https://opportunitydesk.org/2026/12/16/claude-corps-2027/"
  },
  {
   "destaque": false,
