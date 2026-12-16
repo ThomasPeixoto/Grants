@@ -1,6 +1,27 @@
 [
  {
   "destaque": false,
+  "encontrado": "2026-12-16",
+  "fontes": [
+   "Opportunities Corners"
+  ],
+  "id": "86c3d7d4f93eb5b0",
+  "motivos": [
+   "ia: ai",
+   "financiamento: fellowship",
+   "elegibilidade: open to all"
+  ],
+  "pontos": 7,
+  "prazo": "2026-12-20",
+  "prazo_rotulo": "",
+  "publicado": "2026-12-15",
+  "resumo": "Applications are open for the M3 Fellowship 2027 in London, United Kingdom. The M3 Fellowship is a fully funded, paid fellowship for experienced cybersecurity and security professionals looking to transition into AI security and help reduce the global catastrophic risks associated with advanced artificial intelligence. Organized by the team behind AISB, the fellowship will begin […] The post M3 Fellowship 2027 in Lon",
+  "tipo": "bolsa",
+  "titulo": "M3 Fellowship 2027 in London, UK (Fully Funded)",
+  "url": "https://opportunitiescorners.com/m3-fellowship-2027/"
+ },
+ {
+  "destaque": false,
   "encontrado": "2026-12-12",
   "fontes": [
    "fundsforNGOs"
