@@ -1,5 +1,25 @@
 [
  {
+  "destaque": false,
+  "encontrado": "2026-12-17",
+  "fontes": [
+   "Opportunity Desk (fellowships)"
+  ],
+  "id": "121e96b28a077403",
+  "motivos": [
+   "ia: ai",
+   "financiamento: fellowship"
+  ],
+  "pontos": 5,
+  "prazo": "2026-12-18",
+  "prazo_rotulo": "",
+  "publicado": "2026-12-17",
+  "resumo": "Deadline: December 18, 2026 Applications are open for the AIM Safety Fellowship 2027. This 3-month research program offers the opportunity to work alongside AI researchers and contribute to AI safety and security research. AIM Intelligence studies how AI systems fail and builds tools to improve their safety. Stinger tests for vulnerabilities, while Starfort monitors risks [...]",
+  "tipo": "bolsa",
+  "titulo": "AIM Safety Fellowship 2027",
+  "url": "https://opportunitydesk.org/2026/12/17/aim-safety-fellowship-2027/"
+ },
+ {
   "destaque": true,
   "encontrado": "2026-12-16",
   "fontes": [
