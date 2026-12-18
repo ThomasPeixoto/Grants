@@ -1,6 +1,48 @@
 [
  {
   "destaque": false,
+  "encontrado": "2026-12-18",
+  "fontes": [
+   "Opportunity Desk (fellowships)"
+  ],
+  "id": "f307e1dcb6b6afc6",
+  "motivos": [
+   "ia: ai",
+   "etapa: early-career",
+   "financiamento: fellowship",
+   "elegibilidade: worldwide"
+  ],
+  "pontos": 9,
+  "prazo": "",
+  "prazo_rotulo": "contínuo",
+  "publicado": "2026-12-18",
+  "resumo": "Deadline: Ongoing Applications are open for the Coasted Code STEM Educators Fellowship 2027. A fellowship for teachers and early-career educators who want to bring coding, AI and STEM into their schools, with training and support from the Coasted Code team. Coasted Code is a STEM.org Accredited school teaching AI, coding and robotics to children aged [...]",
+  "tipo": "bolsa",
+  "titulo": "Coasted Code STEM Educators Fellowship 2027",
+  "url": "https://opportunitydesk.org/2026/12/18/coasted-code-stem-educators-fellowship-2027/"
+ },
+ {
+  "destaque": false,
+  "encontrado": "2026-12-18",
+  "fontes": [
+   "fundsforNGOs"
+  ],
+  "id": "593d550bb0718953",
+  "motivos": [
+   "ia: ai",
+   "financiamento: fellowship"
+  ],
+  "pontos": 5,
+  "prazo": "2027-01-13",
+  "prazo_rotulo": "",
+  "publicado": "2026-12-18",
+  "resumo": "The SPAR Fellowship, offered by Kairos, is a three-month, flexible program designed to connect professionals and students with opportunities to work on AI safety, policy, and fieldbuilding projects. Applications for the Spring 2027 cohort are open until 13 January 2027. The post Applications Open for SPAR AI Safety Fellowship first appeared on fundsforNGOs .",
+  "tipo": "bolsa",
+  "titulo": "Applications Open for SPAR AI Safety Fellowship",
+  "url": "https://www2.fundsforngos.org/individuals/applications-open-for-spar-ai-safety-fellowship/"
+ },
+ {
+  "destaque": false,
   "encontrado": "2026-12-17",
   "fontes": [
    "Opportunity Desk (fellowships)"

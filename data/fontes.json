@@ -1,9 +1,9 @@
 {
- "atualizado": "2026-12-17",
+ "atualizado": "2026-12-18",
  "fontes": {
   "Conservation Leadership Programme": {
-   "erro": "HTTP 202",
-   "status": "erro"
+   "itens": 10,
+   "status": "ok"
   },
   "DAAD": {
    "erro": "DAAD scholarships.js: sem resposta",
@@ -42,7 +42,7 @@
    "status": "ok"
   },
   "ProFellow": {
-   "itens": 0,
+   "itens": 12,
    "status": "ok"
   },
   "Save Our Seas Foundation": {
@@ -66,8 +66,8 @@
    "status": "ok"
   },
   "fundsforNGOs": {
-   "erro": "HTTP 403",
-   "status": "erro"
+   "itens": 25,
+   "status": "ok"
   }
  }
 }
