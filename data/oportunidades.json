@@ -1,5 +1,153 @@
 [
  {
+  "destaque": true,
+  "encontrado": "2026-12-21",
+  "fontes": [
+   "Terra Viva Grants"
+  ],
+  "id": "ce0d66407565004a",
+  "motivos": [
+   "fonte +1",
+   "ecologia: conservation, marine, ocean",
+   "etapa: early-career",
+   "financiamento: fellowship"
+  ],
+  "pontos": 14,
+  "prazo": "2027-01-11",
+  "prazo_rotulo": "",
+  "publicado": "2026-12-21",
+  "resumo": "The Ocean Leaders Fellowship is a 12-month venture-building program designed for early-career ocean professionals and entrepreneurs aged 18–35 who are developing solutions to protect and restore ocean health. The fellowship supports individuals working across areas such as marine conservation, sustainable fisheries, climate resilience, blue innovation, and ocean policy. Selected fellows receive tailored mentorship, l",
+  "tipo": "bolsa",
+  "titulo": "Sustainable Ocean Alliance — Ocean Leaders Fellowship",
+  "url": "https://www.terravivagrants.org/ocean-leaders-fellowship/"
+ },
+ {
+  "destaque": true,
+  "encontrado": "2026-12-21",
+  "fontes": [
+   "Scholars4Dev"
+  ],
+  "id": "469213da2e1fb6b5",
+  "motivos": [
+   "ecologia: environmental science",
+   "ia: data science",
+   "financiamento: scholarships",
+   "elegibilidade: international students"
+  ],
+  "pontos": 10,
+  "prazo": "2027-01-15",
+  "prazo_rotulo": "",
+  "publicado": "2026-12-21",
+  "resumo": "Do you want to study in Denmark in 2027? Know more about the top 10 scholarships in Denmark for international students from outside the EU/EEA, which waive tuition fees and in many cases add a monthly grant for living costs. Read more » The post Top 10 Scholarships in Denmark for International Students first appeared on Scholars4DeV . ©iStock.com/cofkocof Higher education in Denmark is free for students from the EU/E",
+  "tipo": "bolsa",
+  "titulo": "Top 10 Scholarships in Denmark for International Students",
+  "url": "https://www.scholars4dev.com/scholarships-in-denmark-for-international-students/"
+ },
+ {
+  "destaque": true,
+  "encontrado": "2026-12-21",
+  "fontes": [
+   "Opportunities Corners"
+  ],
+  "id": "b73657efb0cad819",
+  "motivos": [
+   "ia: machine learning, artificial intelligence",
+   "financiamento: fellowship",
+   "elegibilidade: all nationalities"
+  ],
+  "pontos": 10,
+  "prazo": "2027-01-10",
+  "prazo_rotulo": "",
+  "publicado": "2026-12-21",
+  "resumo": "Applications are now open for the fully-funded MATS Summer 2027 Research Fellowship, an international research opportunity for aspiring researchers interested in Artificial Intelligence (AI) safety, alignment, security, and governance. The Machine Learning Alignment & Theory Scholars (MATS) Program welcomes applicants from around the world, including both US and international candidates. The 12-week fellowship will t",
+  "tipo": "bolsa",
+  "titulo": "MATS Summer 2027 Fellowship in USA (Fully Funded)",
+  "url": "https://opportunitiescorners.com/mats-summer-2027-fellowship/"
+ },
+ {
+  "destaque": false,
+  "encontrado": "2026-12-21",
+  "fontes": [
+   "Terra Viva Grants"
+  ],
+  "id": "1009d11a40395c2d",
+  "motivos": [
+   "fonte +1",
+   "ecologia: biodivers, climate change",
+   "etapa: doctoral",
+   "financiamento: fellowship",
+   "pós-doc (-3)"
+  ],
+  "pontos": 8,
+  "prazo": "2027-01-31",
+  "prazo_rotulo": "",
+  "publicado": "2026-12-21",
+  "resumo": "The JSPS-UNU Postdoctoral Fellowship Program supports sustainability research at host institutions across Japan. The research themes are governance for climate change and sustainable development, biodiversity and society, water and resource management, and innovation and education. Applicants must be citizens of a country with diplomatic relations with Japan. Japanese nationals and permanent residents of Japan are ..",
+  "tipo": "bolsa",
+  "titulo": "JSPS-UNU — Postdoctoral Fellowship Program in Sustainability Research",
+  "url": "https://www.terravivagrants.org/unu-ias-postdoctoral-fellowship/"
+ },
+ {
+  "destaque": false,
+  "encontrado": "2026-12-21",
+  "fontes": [
+   "Terra Viva Grants"
+  ],
+  "id": "0b9d6a0dcff383a7",
+  "motivos": [
+   "fonte +1",
+   "ecologia: conservation, wildlife"
+  ],
+  "pontos": 7,
+  "prazo": "2027-11-15",
+  "prazo_rotulo": "",
+  "publicado": "2026-12-21",
+  "resumo": "Wildlife Acoustics aims to advance animal biology research, habitat monitoring and environmental conservation through bio-acoustics recording technology. The Wildlife Acoustics Scientific Product Grant Program offers US$4 thousand of product-in-kind grants to biologists, researchers, conservationists, and students who work for charitable, educational, and other tax-exempt organizations. Wildlife Acoustics provides ad",
+  "tipo": "outro",
+  "titulo": "Wildlife Acoustics — Bio-Acoustics Product Grants",
+  "url": "https://www.terravivagrants.org/bio-acoustics-product-grants/"
+ },
+ {
+  "destaque": false,
+  "encontrado": "2026-12-21",
+  "fontes": [
+   "fundsforNGOs"
+  ],
+  "id": "d974950b82f69d30",
+  "motivos": [
+   "ecologia: ecosystem",
+   "financiamento: research grants"
+  ],
+  "pontos": 5,
+  "prazo": "2027-01-16",
+  "prazo_rotulo": "",
+  "publicado": "2026-12-21",
+  "resumo": "The Council for the Development of Social Science Research in Africa (CODESRIA) invites African researchers to submit proposals for research grants on university ecosystems. This initiative, funded by the Andrew Carnegie Foundation, supports research in higher education, gender, academic freedom, and associational life in African universities. The deadline for submission is 16 January 2027. The post Call for Proposal",
+  "tipo": "pesquisa",
+  "titulo": "Call for Proposals: Research Grants on University Ecosystems",
+  "url": "https://www2.fundsforngos.org/fellowships/call-for-proposals-research-grants-on-university-ecosystems/"
+ },
+ {
+  "destaque": false,
+  "encontrado": "2026-12-21",
+  "fontes": [
+   "Opportunity Desk (fellowships)"
+  ],
+  "id": "3bc4519523ce482c",
+  "motivos": [
+   "ia: ai",
+   "financiamento: fellowship"
+  ],
+  "pontos": 5,
+  "prazo": "2027-01-15",
+  "prazo_rotulo": "",
+  "publicado": "2026-12-21",
+  "resumo": "Deadline: January 15, 2027 Applications are open for the Public AI Policy Fellowship 2027. Public AI has a lot of builders and not many people translating what they need into policy. The Public AI Policy Fellowship is a 2027 pilot for a small cohort of policy fellows who do that work: map where policy is [...]",
+  "tipo": "bolsa",
+  "titulo": "Public AI Policy Fellowship 2027 (up to $1,000)",
+  "url": "https://opportunitydesk.org/2026/12/21/public-ai-policy-fellowship-2027/"
+ },
+ {
   "destaque": false,
   "encontrado": "2026-12-18",
   "fontes": [
