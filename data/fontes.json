@@ -1,12 +1,12 @@
 {
- "atualizado": "2026-12-23",
+ "atualizado": "2026-12-24",
  "fontes": {
   "Conservation Leadership Programme": {
    "itens": 10,
    "status": "ok"
   },
   "DAAD": {
-   "erro": "DAAD scholarships.js: sem resposta",
+   "erro": "Expecting value: line 1 column 1 (char 0)",
    "status": "erro"
   },
   "GEO BON (observação da biodiversidade)": {
