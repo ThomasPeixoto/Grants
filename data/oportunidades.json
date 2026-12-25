@@ -1,5 +1,66 @@
 [
  {
+  "destaque": false,
+  "encontrado": "2026-12-25",
+  "fontes": [
+   "Opportunity Desk (fellowships)"
+  ],
+  "id": "c171d9378cd5e8a3",
+  "motivos": [
+   "ecologia: species",
+   "ia: ai",
+   "financiamento: fellowship"
+  ],
+  "pontos": 8,
+  "prazo": "2027-01-24",
+  "prazo_rotulo": "",
+  "publicado": "2026-12-25",
+  "resumo": "Deadline: January 24, 2027 Applications for the BlueDot Impact Deep Field Fellowship 2027 are now open. AI companies are trying to build machines that are more capable than all humans at all tasks. If they succeed, it will be the most transformative thing that has ever happened to our species. It could lead to a [...]",
+  "tipo": "bolsa",
+  "titulo": "BlueDot Impact Deep Field Fellowship 2027 (Funded trip to San Francisco + $10,000 stipend)",
+  "url": "https://opportunitydesk.org/2026/12/25/bluedot-impact-deep-field-fellowship-2027/"
+ },
+ {
+  "destaque": false,
+  "encontrado": "2026-12-25",
+  "fontes": [
+   "Opportunity Desk (fellowships)"
+  ],
+  "id": "eeaa94636dc1752c",
+  "motivos": [
+   "ia: ai",
+   "financiamento: fellowship"
+  ],
+  "pontos": 5,
+  "prazo": "2027-01-29",
+  "prazo_rotulo": "",
+  "publicado": "2026-12-25",
+  "resumo": "Deadline: January 29, 2027 Applications are invited for the Physical AI Fellowship 2027. The Physical AI Fellowship, powered by AWS, NVIDIA, and MassRobotics, is an 8-week virtual program designed to accelerate high-potential startups at the intersection of robotics and physical AI. Fellows gain access to experts from AWS science and engineering, AWS compute and cloud [...]",
+  "tipo": "bolsa",
+  "titulo": "Physical AI Fellowship 2027 for Startups",
+  "url": "https://opportunitydesk.org/2026/12/25/physical-ai-fellowship-2027/"
+ },
+ {
+  "destaque": false,
+  "encontrado": "2026-12-25",
+  "fontes": [
+   "Opportunity Desk (fellowships)"
+  ],
+  "id": "209188a7dee60959",
+  "motivos": [
+   "ecologia: climate change",
+   "financiamento: fellowship"
+  ],
+  "pontos": 5,
+  "prazo": "2027-01-03",
+  "prazo_rotulo": "",
+  "publicado": "2026-12-25",
+  "resumo": "Deadline: January 3, 2027 Applications for the Constellations Fellowship Spring 2027 are open. The Constellations Fellowship offers 12-14 weeks of 100% remote, entry-level career experience in the field of climate change. Fellows gain real-life, hands-on professional development and career-building skills. They are fostering the next generation of climate leaders by connecting students and recent graduates [...]",
+  "tipo": "bolsa",
+  "titulo": "Constellations Fellowship Spring 2027 ($1,000 stipend)",
+  "url": "https://opportunitydesk.org/2026/12/25/constellations-fellowship-spring-2027/"
+ },
+ {
   "destaque": true,
   "encontrado": "2026-12-21",
   "fontes": [
@@ -1665,26 +1726,6 @@
   "tipo": "bolsa",
   "titulo": "The DAAD Heilbronn AI Fellowship 2026/2027 for International Postdoctoral Researchers in Artificial Intelligence (Funded study in Germany)",
   "url": "https://www.opportunitiesforafricans.com/the-daad-heilbronn-ai-fellowship-2026-2027-for-international-postdoctoral-researchers-in-artificial-intelligence/"
- },
- {
-  "destaque": false,
-  "encontrado": "2026-10-23",
-  "fontes": [
-   "Opportunity Desk (fellowships)"
-  ],
-  "id": "9edb024cb0cafe96",
-  "motivos": [
-   "ia: ai",
-   "financiamento: fellowship"
-  ],
-  "pontos": 5,
-  "prazo": "2026-10-25",
-  "prazo_rotulo": "",
-  "publicado": "2026-10-22",
-  "resumo": "Deadline: October 25, 2026 Applications are open for the AIRC Non-Resident Research Fellowship in AI and Social Sciences 2027. Artificial intelligence is reshaping how people work, learn, communicate, make decisions and interact with institutions. Understanding these changes requires more than technical expertise; it requires the perspectives, methods and critical judgement of the social sciences. The [...]",
-  "tipo": "bolsa",
-  "titulo": "AIRC Non-Resident Research Fellowship in AI and Social Sciences 2027",
-  "url": "https://opportunitydesk.org/2026/10/22/airc-non-resident-research-fellowship-in-ai-and-social-sciences-2027/"
  },
  {
   "destaque": true,
